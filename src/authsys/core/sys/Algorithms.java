@@ -270,7 +270,7 @@ public class Algorithms
    */
   public static String getBinarySearch()
   {
-    return "// BINARY SEARCH\n\nstart\n   integer A[10]\n   integer hi\n   integer mid\n   integer lo\n   integer searchValue\n   boolean found\n\n   A.initialize(1)\n   lo = 0\n   hi = 9\n   found = false\n   searchValue = 7\n\n   while(found == false)\n      mid = (hi + lo) / 2\n      if(A[mid] == searchValue)\n         found = true         \n      else \n         if(A[mid] < searchValue)\n            lo = mid + 1\n         else\n            hi = mid - 1\n         endif\n      endif\n      if(hi < lo)\n         end\n      endif\n   endwhile\nend\n\n";
+    return "// BINARY SEARCH\n\nstart\n   integer A[10]\n   integer hi\n   integer mid\n   integer lo\n   integer searchValue\n   integer i\n   boolean found\n\n   // Fill A with 1 to 10: binary search needs a sorted array\n   i = 0\n   while(i < 10)\n      A[i] = i + 1\n      i = i + 1\n   endwhile\n   lo = 0\n   hi = 9\n   found = false\n   searchValue = 7\n\n   while(found == false)\n      mid = (hi + lo) / 2\n      if(A[mid] == searchValue)\n         found = true         \n      else \n         if(A[mid] < searchValue)\n            lo = mid + 1\n         else\n            hi = mid - 1\n         endif\n      endif\n      if(hi < lo)\n         end\n      endif\n   endwhile\nend\n\n";
   }
   public static String getTomsSortAndSearch()
   {
